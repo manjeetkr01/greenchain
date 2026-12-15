@@ -1,0 +1,80 @@
+[
+  {
+    "recyclerId": "REC-AUTH-01",
+    "name": "Sahyadri E-Waste Recyclers Pvt. Ltd.",
+    "location": "Bhosari MIDC, Pune",
+    "lat": 18.6298,
+    "lng": 73.8475,
+    "distanceKm": 3.2,
+    "materialsAccepted": [
+      "PCB",
+      "Cables",
+      "Batteries",
+      "Motors",
+      "LCD",
+      "CRT",
+      "Plastics"
+    ],
+    "authorizationStatus": "Authorized (MPCB / CPCB EPR Reg #MH-2024-881)",
+    "contact": "+91-98220-11223",
+    "pickupAvailable": true,
+    "serviceArea": "Pune & PCMC (15 km)",
+    "offeredRates": {
+      "PCB": 580,
+      "Cables": 365,
+      "Batteries": 165,
+      "Motors": 270,
+      "LCD": 98,
+      "CRT": 44,
+      "Plastics": 36
+    }
+  },
+  {
+    "recyclerId": "REC-AUTH-02",
+    "name": "Deccan Green Metal & PCB Recovery",
+    "location": "Chakan Industrial Area, Pune",
+    "lat": 18.7606,
+    "lng": 73.8636,
+    "distanceKm": 7.8,
+    "materialsAccepted": [
+      "PCB",
+      "Cables",
+      "Motors",
+      "Batteries"
+    ],
+    "authorizationStatus": "Authorized (CPCB EPR Reg #MH-2025-314)",
+    "contact": "+91-97650-44556",
+    "pickupAvailable": false,
+    "serviceArea": "PCMC, Chakan & Talegaon",
+    "offeredRates": {
+      "PCB": 610,
+      "Cables": 355,
+      "Batteries": 180,
+      "Motors": 285
+    }
+  },
+  {
+    "recyclerId": "REC-AUTH-03",
+    "name": "Narmada Circular Plastics & Glass",
+    "location": "Hadapsar Industrial Estate, Pune",
+    "lat": 18.5089,
+    "lng": 73.9259,
+    "distanceKm": 11.4,
+    "materialsAccepted": [
+      "LCD",
+      "CRT",
+      "Plastics",
+      "Cables"
+    ],
+    "authorizationStatus": "Authorized (MPCB Reg #MH-2023-509)",
+    "contact": "+91-98901-77889",
+    "pickupAvailable": false,
+    "serviceArea": "Pune East & Hadapsar",
+    "offeredRates": {
+      "LCD": 105,
+      "CRT": 48,
+      "Plastics": 40,
+      "Cables": 340
+    }
+  }
+]

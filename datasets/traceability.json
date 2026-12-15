@@ -1,0 +1,134 @@
+[
+  {
+    "traceId": "TRC-5012",
+    "lotId": "LOT-TEST-002",
+    "handoverRef": "KC-HO-EF0804",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 4,
+    "timestamp": "2026-12-14T21:31:07.938Z",
+    "gpsLocation": "18.5204, 73.8567",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5011",
+    "lotId": "LOT-TEST-001",
+    "handoverRef": "KC-HO-37B9D6",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2,
+    "timestamp": "2026-12-14T21:31:07.917Z",
+    "gpsLocation": "18.5204, 73.8567",
+    "recyclerConfirmed": true,
+    "status": "Verified at Authorized Facility"
+  },
+  {
+    "traceId": "TRC-5010",
+    "lotId": "LOT-2026-3563",
+    "handoverRef": "KC-HO-9V25R3",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2.5,
+    "timestamp": "2026-12-14T20:44:16.735Z",
+    "gpsLocation": "30.3391, 77.9492",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5009",
+    "lotId": "LOT-2026-4253",
+    "handoverRef": "KC-HO-QI1437",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2.5,
+    "timestamp": "2026-12-14T20:44:10.142Z",
+    "gpsLocation": "30.3391, 77.9492",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5008",
+    "lotId": "LOT-2026-8890",
+    "handoverRef": "KC-HO-TV6QHF",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2.5,
+    "timestamp": "2026-12-14T20:44:09.940Z",
+    "gpsLocation": "30.3391, 77.9492",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5007",
+    "lotId": "LOT-2026-3924",
+    "handoverRef": "KC-HO-IAJ3P8",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2.5,
+    "timestamp": "2026-12-14T20:44:09.728Z",
+    "gpsLocation": "30.3391, 77.9492",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5006",
+    "lotId": "LOT-2026-9555",
+    "handoverRef": "KC-HO-T58AVV",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2.5,
+    "timestamp": "2026-12-14T20:44:08.364Z",
+    "gpsLocation": "30.3391, 77.9492",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5005",
+    "lotId": "LOT-2026-7427",
+    "handoverRef": "KC-HO-J7OC5P",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2.5,
+    "timestamp": "2026-12-14T20:43:56.623Z",
+    "gpsLocation": "18.5204, 73.8567 (Pune)",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5004",
+    "lotId": "LOT-2026-5417",
+    "handoverRef": "KC-HO-WF6Z9I",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2.5,
+    "timestamp": "2026-12-14T20:43:54.556Z",
+    "gpsLocation": "18.5204, 73.8567 (Pune)",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5003",
+    "lotId": "LOT-2026-7265",
+    "handoverRef": "KC-HO-64AHHF",
+    "photoRef": "camera-capture.jpg",
+    "weightKg": 2.5,
+    "timestamp": "2026-12-14T20:43:47.680Z",
+    "gpsLocation": "18.5204, 73.8567 (Pune)",
+    "recyclerConfirmed": false,
+    "status": "Awaiting Recycler Confirmation"
+  },
+  {
+    "traceId": "TRC-5001",
+    "lotId": "LOT-2026-0001",
+    "handoverRef": "KC-HO-2026-8841",
+    "photoRef": "sample-pcb.jpg",
+    "weightKg": 4.5,
+    "timestamp": "2026-12-12T19:18:30.118Z",
+    "gpsLocation": "18.6298, 73.8475",
+    "recyclerConfirmed": true,
+    "status": "Verified at Authorized Facility"
+  },
+  {
+    "traceId": "TRC-5002",
+    "lotId": "LOT-2026-0002",
+    "handoverRef": "KC-HO-2026-8842",
+    "photoRef": "sample-cables.jpg",
+    "weightKg": 3,
+    "timestamp": "2026-12-13T19:18:30.118Z",
+    "gpsLocation": "18.6492, 73.7910",
+    "recyclerConfirmed": true,
+    "status": "Verified at Authorized Facility"
+  }
+]

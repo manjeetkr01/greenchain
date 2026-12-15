@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenChain — Collector App</title>
+  <link rel="icon" type="image/jpeg" href="/logo.jpg" />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <meta name="theme-color" content="#146c43" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <img src="/logo.jpg" alt="GreenChain logo" class="brand-logo" />
+        <span id="brandName">GreenChain</span>
+      </div>
+      <div class="nav-pills">
+        <a href="/" class="pill-link active">Collector App</a>
+        <a href="/recycler.html" class="pill-link">Recycler Portal</a>
+        <a href="/datasets.html" class="pill-link">Datasets</a>
+      </div>
+    </div>
+    <div class="status-bar">
+      <div>
+        <select id="langSelect" class="lang-select" aria-label="Language">
+          <optgroup label="Northern Region (State-wise)">
+            <option value="hi">UP / Delhi / MP — हिंदी (Hindi)</option>
+            <option value="bho">Bihar / East UP — भोजपुरी (Bhojpuri)</option>
+            <option value="mai">Bihar (Mithila) — मैथिली (Maithili)</option>
+            <option value="pa">Punjab — ਪੰਜਾਬੀ (Punjabi)</option>
+            <option value="bgc">Haryana — हरियाणवी (Haryanvi)</option>
+            <option value="raj">Rajasthan — राजस्थानी (Rajasthani)</option>
+            <option value="gbm">Uttarakhand — गढ़वाली (Garhwali)</option>
+          </optgroup>
+          <optgroup label="Other / National">
+            <option value="mr">Maharashtra — मराठी (Marathi)</option>
+            <option value="en" selected>All India — English</option>
+          </optgroup>
+        </select>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center;">
+        <button id="networkToggle" class="sync-pill" type="button">
+          <span id="netDot">🟢</span>
+          <span id="netLabel">Online</span>
+        </button>
+        <button id="syncBtn" class="sync-pill" type="button" style="display:none;">
+          🔄 <span id="syncCount">0</span> <span id="syncLabel">Pending Sync</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- TAB 1: PRICE BOARD -->
+    <section id="tab-prices" class="tab-panel active">
+      <div class="card">
+        <div class="card-title">
+          <span id="priceBoardTitle">Today’s Fair E-Waste Rates (Pune)</span>
+          <div style="display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
+            <button id="volumeToggleBtn" class="btn btn-sm btn-secondary" type="button">🔊 Volume: ON</button>
+            <button id="listenAllBtn" class="btn btn-sm btn-accent" type="button">🔊 <span id="listenAllTxt">Listen Rates</span></button>
+          </div>
+        </div>
+        <div id="priceList" class="grid-2"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: SELL / CREATE LOT -->
+    <section id="tab-sell" class="tab-panel">
+      <div class="card">
+        <div class="card-title">
+          <span id="createLotTitle">Create Digital Material Lot</span>
+          <span class="badge badge-blue">Offline-Ready</span>
+        </div>
+
+        <label for="photoInput" id="lblPhoto">1. Photo of Material (AI Auto-Detect)</label>
+        <input id="photoInput" type="file" accept="image/*" capture="environment" />
+        <small id="aiDetectHint" style="color:var(--muted); display:block; margin-top:4px;">Upload or take a photo — AI will suggest the category.</small>
+        <img id="photoPreview" class="preview-img" style="display:none;" alt="Material preview" />
+        <div id="aiResult" class="alert alert-ok" style="display:none;"></div>
+
+        <label id="lblCategory">2. Material Category</label>
+        <div id="categoryGrid" class="category-grid"></div>
+
+        <label for="weightInput" id="lblWeight">3. Approximate Weight (kg)</label>
+        <input id="weightInput" type="number" min="0.5" step="0.5" value="2.5" />
+
+        <div class="alert alert-ok" style="display:flex; justify-content:space-between; align-items:center;">
+          <div>
+            <div id="lblEstimate" style="font-size:0.82rem;">Estimated Fair Value</div>
+            <div id="estimateAmount" style="font-size:1.35rem; font-weight:800;">₹0</div>
+          </div>
+          <button id="speakEstimateBtn" type="button" class="btn btn-sm btn-secondary">🔊</button>
+        </div>
+
+        <label for="recyclerSelect" id="lblRecycler">4. Choose Authorized Recycler</label>
+        <select id="recyclerSelect"></select>
+        <div id="recyclerMatchInfo" style="margin-top:6px; font-size:0.82rem; color:var(--muted);"></div>
+
+        <label for="paymentSelect" id="lblPayment">5. Payment Mode (Cash Allowed)</label>
+        <select id="paymentSelect">
+          <option value="Cash" id="optCash">Cash on Handover</option>
+          <option value="UPI" id="optUpi">UPI / Digital (Optional)</option>
+        </select>
+
+        <button id="submitLotBtn" type="button" class="btn btn-block" style="margin-top:14px;">
+          ✅ <span id="submitLotTxt">Generate Verifiable Handover Receipt</span>
+        </button>
+
+        <div id="handoverReceipt" class="card" style="display:none; margin-top:14px; border:2px solid var(--primary); background:#f5fbf7;"></div>
+      </div>
+    </section>
+
+    <!-- TAB 3: RECYCLERS -->
+    <section id="tab-recyclers" class="tab-panel">
+      <div class="card">
+        <div class="card-title">
+          <span id="recyclersTitle">Authorized Recyclers Near You</span>
+          <span class="badge badge-green">CPCB / MPCB Verified</span>
+        </div>
+        <div id="recyclerCards"></div>
+      </div>
+    </section>
+
+    <!-- TAB 4: LEDGER -->
+    <section id="tab-ledger" class="tab-panel">
+      <div class="card">
+        <div class="card-title">
+          <span id="ledgerTitle">Earnings & Handover Ledger</span>
+          <span class="badge badge-blue" id="collectorIdBadge">COL-MH-101</span>
+        </div>
+        <div class="stat-row">
+          <div class="stat-box">
+            <div class="stat-val" id="statEarned">₹0</div>
+            <div class="stat-lbl" id="lblEarned">Total Earned</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="statPending" style="color:var(--accent);">₹0</div>
+            <div class="stat-lbl" id="lblPending">Pending Dues</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-val" id="statLots">0</div>
+            <div class="stat-lbl" id="lblLots">Total Lots</div>
+          </div>
+        </div>
+        <div id="ledgerList"></div>
+      </div>
+    </section>
+
+    <!-- TAB 5: SAFETY -->
+    <section id="tab-safety" class="tab-panel">
+      <div class="card">
+        <div class="card-title">
+          <span id="safetyTitle">Safe E-Waste Handling Guide</span>
+          <button id="listenSafetyBtn" class="btn btn-sm btn-secondary" type="button">🔊</button>
+        </div>
+        <p id="safetyLead" style="color:var(--muted); margin-bottom:12px;"></p>
+        <div id="safetyCards"></div>
+      </div>
+    </section>
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-tab active" data-tab="prices" type="button">
+      <span class="tab-icon">💰</span>
+      <span id="navPrices">Prices</span>
+    </button>
+    <button class="nav-tab" data-tab="sell" type="button">
+      <span class="tab-icon">📸</span>
+      <span id="navSell">Sell Lot</span>
+    </button>  
+    <button class="nav-tab" data-tab="recyclers" type="button">
+      <span class="tab-icon">🏭</span>
+      <span id="navRecyclers">Recyclers</span>
+    </button>
+    <button class="nav-tab" data-tab="ledger" type="button">
+      <span class="tab-icon">📒</span>
+      <span id="navLedger">Ledger</span>
+    </button>
+    <button class="nav-tab" data-tab="safety" type="button">
+      <span class="tab-icon">⚠️</span>
+      <span id="navSafety">Safety</span>
+    </button>
+  </nav>
+
+  <script src="/i18n.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

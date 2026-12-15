@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GreenChain — Live Datasets</title>
+  <link rel="icon" type="image/jpeg" href="/logo.jpg" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-row">
+      <div class="brand">
+        <img src="/logo.jpg" alt="GreenChain logo" class="brand-logo" />
+        <span>SIH26229 Live Structured Datasets</span>
+      </div>
+      <div class="nav-pills">
+        <a href="/" class="pill-link">Collector App</a>
+        <a href="/recycler.html" class="pill-link">Recycler Portal</a>
+        <a href="/datasets.html" class="pill-link active">Datasets</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <div class="card-title">
+        <span>Dynamic Field & Platform Datasets</span>
+        <a id="csvLink" href="/api/datasets/transactions?format=csv" class="btn btn-sm">⬇️ Export CSV</a>
+      </div>
+      <div style="display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px;">
+        <button class="btn btn-sm ds-btn" data-ds="materials">Materials</button>
+        <button class="btn btn-sm ds-btn btn-secondary" data-ds="prices">Prices</button>
+        <button class="btn btn-sm ds-btn btn-secondary" data-ds="recyclers">Recyclers</button>
+        <button class="btn btn-sm ds-btn btn-secondary" data-ds="transactions">Transactions</button>
+        <button class="btn btn-sm ds-btn btn-secondary" data-ds="traceability">Traceability</button>
+        <button class="btn btn-sm ds-btn btn-secondary" data-ds="collectors">Collectors</button>
+      </div>
+      <div id="dsMeta" style="font-size:0.84rem; color:var(--muted); margin-bottom:8px;"></div>
+      <div class="table-wrap" id="dsTable"></div>
+    </div>
+  </main>
+
+  <script>
+    async function loadDataset(name) {
+      document.querySelectorAll('.ds-btn').forEach((b) => {
+        b.classList.toggle('btn-secondary', b.dataset.ds !== name);
+      });
+      document.getElementById('csvLink').href = `/api/datasets/${name}?format=csv`;
+      const res = await fetch(`/api/datasets/${name}`).then((r) => r.json());
+      const rows = res.rows || [];
+      document.getElementById('dsMeta').textContent = `Dataset: ${name} • Records: ${rows.length}`;
+      const wrap = document.getElementById('dsTable');
+      if (rows.length === 0) {
+        wrap.innerHTML = '<p>No records yet.</p>';
+        return;
+      }
+      const cols = Object.keys(rows[0]);
+      const thead = `<tr>${cols.map((c) => `<th>${c}</th>`).join('')}</tr>`;
+      const tbody = rows
+        .map(
+          (row) =>
+            `<tr>${cols
+              .map((c) => {
+                const v = row[c];
+                const str = v === null || v === undefined ? '' : typeof v === 'object' ? JSON.stringify(v) : String(v);
+                return `<td>${str.replace(/</g, '&lt;')}</td>`;
+              })
+              .join('')}</tr>`
+        )
+        .join('');
+      wrap.innerHTML = `<table><thead>${thead}</thead><tbody>${tbody}</tbody></table>`;
+    }
+
+    document.querySelectorAll('.ds-btn').forEach((btn) => {
+      btn.addEventListener('click', () => loadDataset(btn.dataset.ds));
+    });
+
+    loadDataset('materials');
+  </script>
+</body>
+</html>

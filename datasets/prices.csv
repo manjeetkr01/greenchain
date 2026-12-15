@@ -1,0 +1,8 @@
+priceId,materialCategory,subCategory,location,dateTime,buyingPrice,unit,marketRange,minRate,maxRate,trend,hazardLevel,recyclerOfferedMax
+"PRC-100","PCB","Printed Circuit Boards (Motherboard/Mobile)","Pune / PCMC","2026-12-14T19:18:30.100Z","550","kg","₹420–₹680","420","680","up","High (Heavy Metals / Acid Leach Risk)","575"
+"PRC-101","Cables","Insulated Copper & Data Cables","Pune / PCMC","2026-12-14T19:18:30.100Z","345","kg","₹280–₹410","280","410","up","High (Dioxin Risk if Burned)","370"
+"PRC-102","Batteries","Li-ion & Lead-Acid E-Waste Batteries","Pune / PCMC","2026-12-14T20:43:26.561Z","173","kg","₹110–₹190","110","190","stable","Critical (Fire & Acid Hazard)","180"
+"PRC-103","Motors","Motors & Magnet-Bearing Assemblies","Pune / PCMC","2026-12-14T19:18:30.100Z","250","kg","₹190–₹310","190","310","up","Medium (Rare-Earth Neodymium Recovery)","275"
+"PRC-104","LCD","LCD / LED Display Panels","Pune / PCMC","2026-12-14T19:18:30.100Z","92","kg","₹65–₹120","65","120","down","Medium (Indium & Mercury Backlight)","117"
+"PRC-105","CRT","CRT Monitors & TVs","Pune / PCMC","2026-12-14T19:18:30.100Z","40","kg","₹28–₹52","28","52","down","Critical (Leaded Glass & Phosphor)","65"
+"PRC-106","Plastics","Mixed E-Waste ABS/HIPS Plastics","Pune / PCMC","2026-12-14T19:18:30.100Z","34","kg","₹24–₹45","24","45","stable","Low (Brominated Flame Retardants)","59"

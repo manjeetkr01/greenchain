@@ -1,0 +1,11 @@
+{
+  "name": "kabadiwala-connect",
+  "version": "1.0.0",
+  "description": "SIH26229 Kabadiwala Connect - Offline-First Formal E-Waste Recycling Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.js",
+    "export-datasets": "node -e \"const s = require('./data/store'); s.writeDb(s.readDb()); console.log('Datasets saved to datasets/ folder');\""
+  }
+}

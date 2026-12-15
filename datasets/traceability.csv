@@ -1,0 +1,13 @@
+traceId,lotId,handoverRef,photoRef,weightKg,timestamp,gpsLocation,recyclerConfirmed,status
+"TRC-5012","LOT-TEST-002","KC-HO-EF0804","camera-capture.jpg","4","2026-12-14T21:31:07.938Z","18.5204, 73.8567","false","Awaiting Recycler Confirmation"
+"TRC-5011","LOT-TEST-001","KC-HO-37B9D6","camera-capture.jpg","2","2026-12-14T21:31:07.917Z","18.5204, 73.8567","true","Verified at Authorized Facility"
+"TRC-5010","LOT-2026-3563","KC-HO-9V25R3","camera-capture.jpg","2.5","2026-12-14T20:44:16.735Z","30.3391, 77.9492","false","Awaiting Recycler Confirmation"
+"TRC-5009","LOT-2026-4253","KC-HO-QI1437","camera-capture.jpg","2.5","2026-12-14T20:44:10.142Z","30.3391, 77.9492","false","Awaiting Recycler Confirmation"
+"TRC-5008","LOT-2026-8890","KC-HO-TV6QHF","camera-capture.jpg","2.5","2026-12-14T20:44:09.940Z","30.3391, 77.9492","false","Awaiting Recycler Confirmation"
+"TRC-5007","LOT-2026-3924","KC-HO-IAJ3P8","camera-capture.jpg","2.5","2026-12-14T20:44:09.728Z","30.3391, 77.9492","false","Awaiting Recycler Confirmation"
+"TRC-5006","LOT-2026-9555","KC-HO-T58AVV","camera-capture.jpg","2.5","2026-12-14T20:44:08.364Z","30.3391, 77.9492","false","Awaiting Recycler Confirmation"
+"TRC-5005","LOT-2026-7427","KC-HO-J7OC5P","camera-capture.jpg","2.5","2026-12-14T20:43:56.623Z","18.5204, 73.8567 (Pune)","false","Awaiting Recycler Confirmation"
+"TRC-5004","LOT-2026-5417","KC-HO-WF6Z9I","camera-capture.jpg","2.5","2026-12-14T20:43:54.556Z","18.5204, 73.8567 (Pune)","false","Awaiting Recycler Confirmation"
+"TRC-5003","LOT-2026-7265","KC-HO-64AHHF","camera-capture.jpg","2.5","2026-12-14T20:43:47.680Z","18.5204, 73.8567 (Pune)","false","Awaiting Recycler Confirmation"
+"TRC-5001","LOT-2026-0001","KC-HO-2026-8841","sample-pcb.jpg","4.5","2026-12-12T19:18:30.118Z","18.6298, 73.8475","true","Verified at Authorized Facility"
+"TRC-5002","LOT-2026-0002","KC-HO-2026-8842","sample-cables.jpg","3","2026-12-13T19:18:30.118Z","18.6492, 73.7910","true","Verified at Authorized Facility"

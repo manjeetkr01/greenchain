@@ -1,0 +1,13 @@
+lotId,collectorId,category,subCategory,description,imageRef,weightKg,condition,sourceType,estimatedValue,createdAt
+"LOT-TEST-002","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","4","Sorted / Unburned","Doorstep Collection","1380","2026-12-14T21:31:07.938Z"
+"LOT-TEST-001","COL-MH-101","PCB","Printed Circuit Boards (Motherboard/Mobile)","PCB e-waste lot","camera-capture.jpg","2","Sorted / Unburned","Doorstep Collection","1100","2026-12-14T21:31:07.917Z"
+"LOT-2026-3563","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","2.5","Sorted / Unburned","Doorstep Collection","913","2026-12-14T20:44:16.735Z"
+"LOT-2026-4253","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","2.5","Sorted / Unburned","Doorstep Collection","913","2026-12-14T20:44:10.142Z"
+"LOT-2026-8890","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","2.5","Sorted / Unburned","Doorstep Collection","913","2026-12-14T20:44:09.940Z"
+"LOT-2026-3924","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","2.5","Sorted / Unburned","Doorstep Collection","913","2026-12-14T20:44:09.728Z"
+"LOT-2026-9555","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","2.5","Sorted / Unburned","Doorstep Collection","913","2026-12-14T20:44:08.364Z"
+"LOT-2026-7427","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","2.5","Sorted / Unburned","Doorstep Collection","913","2026-12-14T20:43:56.623Z"
+"LOT-2026-5417","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","2.5","Sorted / Unburned","Doorstep Collection","913","2026-12-14T20:43:54.556Z"
+"LOT-2026-7265","COL-MH-101","Cables","Insulated Copper & Data Cables","Cables e-waste lot","camera-capture.jpg","2.5","Sorted / Unburned","Doorstep Collection","913","2026-12-14T20:43:47.680Z"
+"LOT-2026-0001","COL-MH-101","PCB","Printed Circuit Boards (Motherboard/Mobile)","Sorted desktop motherboards and mobile PCBs","sample-pcb.jpg","4.5","Intact / Unburned","Household & Repair Shops","2610","2026-12-12T19:18:30.118Z"
+"LOT-2026-0002","COL-MH-101","Cables","Insulated Copper & Data Cables","Mixed LAN, power cords, and charger cables","sample-cables.jpg","3","Insulated (Not Burned)","Office & Household","950","2026-12-13T19:18:30.118Z"
